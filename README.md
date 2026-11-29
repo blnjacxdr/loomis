@@ -8,7 +8,7 @@ own voice.
 **Try it:** https://second-read-e022c.web.app. No PDF handy? Click "Try Riley's made-up application", and open
 Riley's whole PDF from the link beside it to check every card against the real thing.
 
-Built by Ansel for Google's #BuildHybridAI 2026 hackathon with Firebase AI Logic.
+Built by for Google's #BuildHybridAI 2026 hackathon with Firebase AI Logic.
 
 ## What it catches
 
