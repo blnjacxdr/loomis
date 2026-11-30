@@ -895,3 +895,8 @@ body.phase-reading #showcase{display:none!important}
 /* Riley's sample: the whole PDF, so people can check the cards against it (Nov 27). */
 .sr-sample-pdf{font-size:15px;font-weight:600}
 #res-open-sample{margin-left:6px;font-weight:600;white-space:nowrap}
+
+/* Wordmark: "l", the pencil eyes as the two o's, then "mis". The eyes sit on the baseline at about x-height, like
+   round letters do, and keep their overflow visible for the blink and the happy face. */
+.sr-wordmark{font-weight:900;font-size:26px;line-height:1;letter-spacing:-0.04em;white-space:nowrap}
+.sr-wordmark-oo{display:inline-block;height:.6em;width:auto;aspect-ratio:230/112;vertical-align:-.03em;margin:0 .02em 0 .03em;overflow:visible}
